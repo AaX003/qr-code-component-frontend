@@ -1,0 +1,116 @@
+/* fonts */
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* base layout */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    background: radial-gradient(circle at bottom, #2c7efa4c, #ddc3f6, #ffffff);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+/* main container */
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    place-self: center;
+    min-height: 100vh;
+}
+
+/* card container */
+.qr-card-container {
+    background: #ffffff49;
+    backdrop-filter: blur(20px);
+    border: 7px solid rgba(239, 239, 239, 0.181);
+    box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.378);
+    width: 100%;
+    max-width: 340px;
+    padding: 2rem 1rem;
+    border-radius: 20px;
+    transition: box-shadow 0.3s ease-in-out;
+}
+
+.qr-card-container:hover .img-wrapper img {
+    box-shadow: 2px 2px 20px #2158fd92;
+}
+
+/* image wrapper */
+.img-wrapper img {
+    display: block;
+    margin: 0 auto;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 420px;
+    transition: box-shadow 0.3s ease-in-out;
+}
+
+/* title + subtitle */
+.title, 
+.subtitle {
+    font-weight: 500;
+    text-align: center;
+    text-wrap: balance;
+}
+
+.title {
+    font-family: 'Fredoka', system-ui;
+    font-size: 1.45rem;
+    color: #3b56a0;
+}
+
+.subtitle {
+    font-family: 'Montserrat', system-ui, sans-serif;
+    font-size: 0.9rem;
+    color: #3b56a094;
+}
+
+/* qr code button wrapper + button */
+.qr-code-btn-wrapper {
+    display: flex;
+    justify-content: center;
+    place-self: center;
+}
+
+/* qr code btn (not scanned status) */
+
+.not-scanned {
+    padding: 1rem 1.2rem;
+    background: linear-gradient(90deg, #638dff, #3765e1, #7496f3);
+    box-shadow: 2px 2px 10px #2158fd92;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: .98rem;
+    border: none;
+    color: #ffffff;
+    transition: background 0.3s, box-shadow 0.3s;
+}
+
+.not-scanned:hover {
+    background: linear-gradient(90deg, #2156e9, #6d94ff, #2b5eea);
+    box-shadow: 2px 2px 20px #2158fd92;
+}
+
+/* qr code btn (scanned status) */
+.is-scanned {
+    padding: 1rem 1.2rem;
+    background: linear-gradient(90deg, #46f18b, #37e153, #74f381);
+    box-shadow: 2px 2px 10px #21fd3b92;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: .98rem;
+    border: none;
+    color: #ffffff;
+    animation: pop 0.4s ease;
+    transition: background 0.3s, box-shadow 0.3s;
+}
+
+@keyframes pop {
+  0% { transform: scale(0.9); }
+  70% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
