@@ -1,16 +1,91 @@
-# React + Vite
+# 🌐 QR Code Component
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is my take on the **Frontend Mentor – QR Code Component** challenge!  
+Instead of keeping it purely static, I added a fun interactive twist using **React state**.  
+When you “scan” the QR code, a button changes to confirm the interaction — a playful, but realistic way to simulate a feature without real QR functionality. 💙✨
 
-Currently, two official plugins are available:
+## ✨ Preview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+<div align="center">
+  <img width="548" height="888" alt="QR Code Image" src="https://github.com/user-attachments/assets/a87d669e-d384-4858-8e8e-626f347ddabb" />
+</div>
 
-## React Compiler
+## 📌 The Challenge
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Users should be able to:
 
-## Expanding the ESLint configuration
+- View the component centered on the page  
+- See a clean layout with a QR image, title, and subtitle  
+- Experience responsive, well-structured styling  
+- See your **interactive scan button** in action  
+- Enjoy a soft blue gradient theme matching the original QR image colors  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Built With
+
+- **React (Vite)**  
+- **CSS3 (custom styling)**  
+- **HTML5**  
+- **Google Fonts (Fredoka, Montserrat)**  
+- **React useState for interactivity**
+
+---
+
+## 🎉 Features
+
+### 💙 Custom UI / Theme  
+- Soft blue gradient background  
+- Styled QR card with box-shadow + rounded corners  
+- Title + subtitle using cute, friendly typography  
+- Pastel-adjacent but still matching the original QR color scheme  
+- Smooth hover effects on the card and image
+
+---
+
+## 🎮 My Interactive Twist
+
+- I added a React useState that toggles a button from "Did you scan it?" -> "Scanned!"
+- Two color themes for the button:
+    - 💙 Blue gradient = not yet scanned
+    - 💚 Green gradient = scanned
+- Animations to make the UI more playful while maintaining a professional, responsive layout
+
+---
+
+## 🧠 What I Learned
+
+While completing this mini-project, I tackled:
+- React state to toggle UI interactions
+- Gradient-based button themes
+- Responsive card layout
+- Centralized components with flexbox
+- Google Fonts for typography
+- UI + image aesthetic alignment
+- Small interactive touches to enhance a simple component
+
+---
+
+## 🔗 Links
+
+- Frontend Mentor Challenge:
+https://www.frontendmentor.io/challenges/qr-code-component-iux_sIO_H
+
+- Live Demo:
+https://axacodes-qr-component-frontendmentor.netlify.app/
+
+- GitHub Repo:
+https://github.com/AaX003/qr-code-component-frontend
+
+---
+
+## 💛 Author
+Connect with me:
+- **GitHub**: https://github.com/AaX003
+- **LinkedIn**: https://www.linkedin.com/in/aaxanah-hill-79991431a
+- **YouTube**: https://youtube.com/@axacodes
+---
+
+## 💛 Acknowledgments
+
+Thanks to Frontend Mentor for the challenge -- this challenge was a lot of fun to tackle! 🎉
