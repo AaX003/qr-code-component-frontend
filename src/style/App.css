@@ -7,7 +7,7 @@
 }
 
 body {
-    background: radial-gradient(circle at bottom, #2c7efa4c, #ddc3f6, #ffffff);
+    background: radial-gradient(circle at bottom, #2c7efa4c, #2651ff56, #ffffff);
     margin: 0;
     display: flex;
     justify-content: center;
@@ -63,7 +63,8 @@ body {
     color: #3b56a0;
 }
 
-.subtitle {
+.subtitle,
+.attribution {
     font-family: 'Montserrat', system-ui, sans-serif;
     font-size: 0.9rem;
     color: #3b56a094;
@@ -74,10 +75,10 @@ body {
     display: flex;
     justify-content: center;
     place-self: center;
+    margin-bottom: 5%;
 }
 
 /* qr code btn (not scanned status) */
-
 .not-scanned {
     padding: 1rem 1.2rem;
     background: linear-gradient(90deg, #638dff, #3765e1, #7496f3);
@@ -109,8 +110,22 @@ body {
     transition: background 0.3s, box-shadow 0.3s;
 }
 
+/* animation */
 @keyframes pop {
   0% { transform: scale(0.9); }
   70% { transform: scale(1.05); }
   100% { transform: scale(1); }
+}
+
+/* attribution */
+.attribution {
+    text-align: center;
+    text-wrap: balance;
+    max-width: 36ch;
+}
+
+.attribution a {
+    font-weight: 600;
+    text-decoration: none;
+    color:#204cc5e2;
 }

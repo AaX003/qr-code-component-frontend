@@ -31,10 +31,14 @@ function QrComponent() {
           <button className={`${scanned ? "is-scanned" : "not-scanned"}`} onClick={() => setScanned(true)}>
             {scanned ? "Scanned!" : "Did you scan it?"}
           </button>
-         
         </div>
+
+        <div className="attribution">
+          Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+          Coded by <a href="https://github.com/AaX003" target="_blank">AXACODES</a>.
       </div>
-      
+
+      </div>
     </div>
   )
 }
